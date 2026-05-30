@@ -1,6 +1,6 @@
 # MDHKT
 for the MDHKT model
-# Datasets for Knowledge Tracing Experiments
+# Datasets for MDHKT: Multi-view Dynamic Hypergraph Knowledge Tracing model Experiments
 
 This repository provides links and preprocessing instructions for the public datasets used in our paper.
 
